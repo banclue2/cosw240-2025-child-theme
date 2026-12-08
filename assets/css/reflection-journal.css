@@ -1,0 +1,26 @@
+/* Reflection Journal: handwritten title */
+/* I changed the font to Single Day */
+.wp-block-post-title {
+    font-family: "Single Day", cursive;
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: #11686c;
+}
+
+/* Byline: smaller, softer text */
+.wp-block-post-author-name,
+.wp-block-post-date {
+    font-size: 0.9rem;
+    color: #526575;
+}
+
+/* Post content: white background with padding */
+.wp-block-post-content {
+    background-color: white;
+    padding: 10px;
+}
+
+/* Featured image: black shadow */
+.wp-block-post-featured-image {
+    box-shadow: 10px 10px 5px 0 black;
+}
